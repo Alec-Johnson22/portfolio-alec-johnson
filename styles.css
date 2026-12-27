@@ -12,6 +12,10 @@ Dark Brown: #211D17
 
 /* Global (Base) Styles - MOBILE FIRST */
 
+*, *::before, *::after {
+	box-sizing: border-box;
+}
+
 body {
 	background-color: #211D17;
 	color: #E7DEC2;
@@ -37,6 +41,20 @@ header {
 	letter-spacing: 2.5px;
 }
 
+/* UNDER CONSTRUCTION BAR */
+.construction-container {
+	width: 100%;
+	overflow: hidden;
+	white-space: nowrap;
+	background-color: #FFEA61;
+}
+.construction-text {
+	display: inline-block;
+	padding-left: 100%;
+	animation: scroll-left 15s linear infinite;
+}
+
+/* NO LONGER CONSTRUCTION */
 nav {
 	grid-column: 1 / -1;
 	background-color: #608775;
@@ -166,6 +184,24 @@ footer p {
 	margin-bottom: 1.25rem;
 }
 
+
+/* CONSTRUCTION ANIMATION */
+@keyframes scroll-left {
+	0% {
+		transform: translateX(0%);
+	}
+	100% {
+		transform: translateX(-100%);
+	}
+}
+
+/* REDUCED ANIMATION */
+@media (prefers-reduced-motion: reduce) {
+  .construction-text {
+    animation: none;
+	padding-left: 0%;
+  }
+}
 
 
 /* ===== Media Query (Medium) ===== */

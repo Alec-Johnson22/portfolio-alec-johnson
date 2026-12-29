@@ -88,12 +88,43 @@ main {
 	flex: 1;
 }
 
-.welcome {
+.intro {
 	justify-content: center;
 	align-content: center;
 	text-align: center;
+	background-color: #211D17;
 	color: #E7DEC2;
 	margin: 3rem;
+	padding: 1rem;
+	grid-column: 1 / -1;
+}
+.projects {
+	justify-content: center;
+	align-content: center;
+	text-align: center;
+	background-color: #8A836B;
+	color: #211D17;
+	margin: 0rem;
+	padding: 1rem;
+	grid-column: 1 / -1;
+}
+.resume {
+	justify-content: left;
+	align-content: left;
+	text-align: left;
+	background-color: #608775;
+	color: #E7DEC2;
+	margin: 0rem;
+	padding: 1rem;
+	grid-column: 1 / -1;
+}
+.contact {
+	justify-content: center;
+	align-content: center;
+	text-align: center;
+	background-color: #E7DEC2;
+	color: #211D17;
+	margin: 0rem;
 	padding: 1rem;
 	grid-column: 1 / -1;
 }
